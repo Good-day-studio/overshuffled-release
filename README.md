@@ -1,4 +1,4 @@
-# 胡闹雀桌 · Tile Riot
+# 胡闹雀桌 · Overshuffled
 
 [中文](#中文) | [English](#english)
 
@@ -25,7 +25,7 @@
 
 ## English
 
-Tile Riot (胡闹雀桌) is a 3D party mahjong game with prank skill cards. Play solo, or with friends on the same Wi-Fi.
+Overshuffled (胡闹雀桌) is a 3D party mahjong game with prank skill cards. Play solo, or with friends on the same Wi-Fi.
 
 This repository only hosts installers. It contains no source code.
 
