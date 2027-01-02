@@ -1,0 +1,30 @@
+{
+  "manifest": {
+    "format": 1,
+    "latest": {
+      "version": "0.2.0",
+      "build": 3,
+      "date": "2027-01-01"
+    },
+    "min_build": 3,
+    "download_page": "https://github.com/Good-day-studio/overshuffled-release/releases/latest",
+    "notes": {
+      "en": "Welcome to Overshuffled 0.2.0!\n- New skill card: Cleanse.\n- Choose how long each turn lasts. Each player can now use one Wild Card per round.\n- A new home screen, new nameplates, and names for the bots.\n- Scores now add up while you stay in the same room.\n- The game now checks for updates and can install them for you.\nEveryone at the table needs this version to play together.",
+      "zh": "欢迎来到《胡闹雀桌》0.2.0！\n- 新技能牌「净化」。\n- 出牌时限可以自己选；万能贴纸改为每人每局限用一张。\n- 全新首页和对局名牌，机器人也有了自己的名字。\n- 在同一个房间连续对局，积分会累计。\n- 游戏会自动检查更新，并能一键安装。\n同桌的每个人都更新到这个版本，才能一起联机。"
+    },
+    "platforms": {
+      "macos-arm64": {
+        "kind": "package",
+        "urls": [
+          "https://github.com/Good-day-studio/overshuffled-release/releases/download/v0.2.0-3/HuNaoQueZhuo-macOS-0.2.0-3.zip"
+        ],
+        "size": 96795126,
+        "sha256": "7e1f6b4bad7adbf7ef1abfee7e131eccf1bc60a85ea4625f4ea0ebf823c0255e",
+        "min_os": "13.0"
+      }
+    }
+  },
+  "signatures": [
+    {"key": "8c09a970", "sig": "Pwaymty5n5B16mRWX9LN+DlgONKXj8dMlKqF+ijQcyNmg+YMusZ4Yc7yvFxAS404UUdAE7ifrdlS7zOPJ0JzDQ=="}
+  ]
+}
