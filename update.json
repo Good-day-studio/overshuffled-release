@@ -2,29 +2,30 @@
   "manifest": {
     "format": 1,
     "latest": {
-      "version": "0.2.0",
-      "build": 3,
+      "version": "0.2.1",
+      "build": 4,
       "date": "2027-01-01"
     },
-    "min_build": 3,
+    "min_build": 4,
     "download_page": "https://github.com/Good-day-studio/overshuffled-release/releases/latest",
     "notes": {
-      "en": "Welcome to Overshuffled 0.2.0!\n- New skill card: Cleanse.\n- Choose how long each turn lasts. Each player can now use one Wild Card per round.\n- A new home screen, new nameplates, and names for the bots.\n- Scores now add up while you stay in the same room.\n- The game now checks for updates and can install them for you.\nEveryone at the table needs this version to play together.",
-      "zh": "欢迎来到《胡闹雀桌》0.2.0！\n- 新技能牌「净化」。\n- 出牌时限可以自己选；万能贴纸改为每人每局限用一张。\n- 全新首页和对局名牌，机器人也有了自己的名字。\n- 在同一个房间连续对局，积分会累计。\n- 游戏会自动检查更新，并能一键安装。\n同桌的每个人都更新到这个版本，才能一起联机。"
+      "en": "Overshuffled now speaks Japanese!\n- Pick 日本語 in Settings. Menus, skill cards and the tutorial are all translated.\n- The results screen now says \"Self-draw\" when you win on your own tile.",
+      "ja": "Overshuffled が日本語に対応しました！\n- 設定の言語で「日本語」を選べます。メニューもスキルカードも遊び方も日本語です。\n- 遊び方に、リーチ麻雀とのちがいの説明を追加しました。\n- ツモであがると、結果画面に「ツモ」と表示されます。",
+      "zh": "《胡闹雀桌》有日语版了！\n- 在设置里选「日本語」，菜单、技能牌和新手引导都有日语，字体也换成了日文写法。\n- 自摸胡牌时，结算页的标记改为「自摸」。"
     },
     "platforms": {
       "macos-arm64": {
         "kind": "package",
         "urls": [
-          "https://github.com/Good-day-studio/overshuffled-release/releases/download/v0.2.0-3/HuNaoQueZhuo-macOS-0.2.0-3.zip"
+          "https://github.com/Good-day-studio/overshuffled-release/releases/download/v0.2.1-4/HuNaoQueZhuo-macOS-0.2.1-4.zip"
         ],
-        "size": 96795126,
-        "sha256": "7e1f6b4bad7adbf7ef1abfee7e131eccf1bc60a85ea4625f4ea0ebf823c0255e",
+        "size": 99717618,
+        "sha256": "1d457abad6f5d29ce87ec6f64f96eb8ee3868418a8b0eff83df9c18b21bfa74e",
         "min_os": "13.0"
       }
     }
   },
   "signatures": [
-    {"key": "8c09a970", "sig": "Pwaymty5n5B16mRWX9LN+DlgONKXj8dMlKqF+ijQcyNmg+YMusZ4Yc7yvFxAS404UUdAE7ifrdlS7zOPJ0JzDQ=="}
+    {"key": "8c09a970", "sig": "a7ayBFH0wwRjX6pjuFzIyvkSUrsiS7CmrydaZ+wT+41X79+dB9WL2qIG+lKc5sV5vId0WFzSW8TVcAl4VjPlCQ=="}
   ]
 }
